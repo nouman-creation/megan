@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://m3gan.io/sitemap.xml
